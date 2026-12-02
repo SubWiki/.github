@@ -4,6 +4,9 @@
 
 # Subsystems Wiki
 
+[![GitHub Stars](https://img.shields.io/github/stars/SubWiki/subsystems-wiki?style=flat&label=Stars&color=blue)](https://github.com/SubWiki/subsystems-wiki/stargazers)
+[![View All Releases](https://img.shields.io/badge/Releases-View%20Changelog-success)](https://github.com/SubWiki/subsystems-wiki/releases)
+
 A free, all-in-one **VEX IQ Robotics Competition (VIQRC)** wiki created so student teams don't have to rely on guesswork and trial and error across **building, coding, CAD, driving, engineering notebooking, and other topics**, this wiki aims to teach teams the engineering principles and unspoken rules and tricks that top teams use!
 
 > [!IMPORTANT]
